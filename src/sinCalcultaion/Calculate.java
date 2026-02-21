@@ -1,2 +1,6 @@
-package sinCalcultaion;public interface Calculate {
+package sinCalcultaion;
+
+@FunctionalInterface
+public interface Calculate {
+     double[] calculateSin(int size);
 }
